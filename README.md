@@ -23,8 +23,9 @@ ShelfLife was tested through a pilot involving 150 households, with reported res
 - **Smart Recipe Suggestions** - Discover recipe ideas based on the food you already have.
 - **Food Waste Reduction** - Make better use of groceries and reduce unnecessary waste.
 
-## Technology
-The project website uses HTML, CSS, and JavaScript. The platform also incorporates AI-powered functionality for food management.
+## Source Code
+ShelfLife's application is built using **HTML, CSS, and JavaScript**. The full application source code is maintained separately and is not included in this public repository.
+This repository contains the available website entry point, deployment configuration, and branding assets, providing a public overview of the project and its functionality.
 
 ## Creator
 Developed by **Adin Cuenca-Wertheimer**.
