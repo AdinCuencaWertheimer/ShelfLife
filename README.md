@@ -23,8 +23,10 @@ A provisional patent application has been filed with the United States Patent an
 ## Technology
 ShelfLife's application is developed using HTML, CSS, and JavaScript, with AI-powered functionality supporting its food management features.
 
-## Source Code & Repository
-This public repository serves as a project showcase and contains selected branding assets and project documentation.
-The full application source code is maintained privately and is intentionally not included in this repository.
+## Source Code & Copyright
+© 2026 Adin Cuenca-Wertheimer. All rights reserved.
+This repository serves as a portfolio showcase for ShelfLife.
+The application source code is not publicly available.
 
-*All rights to the original software, branding, and project materials are reserved. No license to reuse, modify, or distribute these materials is granted.*
+All original documentation, screenshots, branding, and
+design assets remain the property of their respective owners.
